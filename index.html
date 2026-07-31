@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>data diri ku </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LAYAR LOGIN SECURITY -->
+    <div id="login-screen">
+        <div class="login-card">
+            <h2>SECURE PORTAL</h2>
+            <p style="margin-bottom: 15px; font-size: 14px; color: var(--light-cyan);">Masukkan Password Keamanan </p>
+            <input type="password" id="pass-input" placeholder="Password...">
+            <br>
+            <button onclick="checkPassword()">AKSES MASUK</button>
+            <div id="error-msg" class="error-msg">Password Salah! Akses Ditolak.</div>
+        </div>
+    </div>
+
+    <!-- KONTEN UTAMA PORTFOLIO -->
+    <div id="main-content">
+        <header>
+            <h1>D A T A &nbsp; D I R I K U </h1>
+            <p>Cyber & Portfolio</p>
+        </header>
+
+        <!-- 4 POIN UTAMA -->
+        <div class="menu-grid">
+            <div class="menu-card" onclick="showInfo('data-diri')">
+                <h3>1. Data Diri</h3>
+                <p>Informasi pribadi & profil profesional</p>
+            </div>
+            <div class="menu-card" onclick="showInfo('motto')">
+                <h3>2. Motto Hidup</h3>
+                <p>Prinsip dan pandangan hidup</p>
+            </div>
+            <div class="menu-card" onclick="showInfo('skill')">
+                <h3>3. Skill</h3>
+                <p>Keahlian Network Engineer & Security</p>
+            </div>
+            <div class="menu-card" onclick="showInfo('sosmed')">
+                <h3>4. Sosial Media</h3>
+                <p>Jejaring dan kontak profesional</p>
+            </div>
+        </div>
+
+        <!-- KOTAK TAMPILAN INFORMASI -->
+        <div id="info-data-diri" class="info-box">
+            <h2>Data Diri</h2>
+            <p><strong>Nama:</strong> muhammad muflih al hakim </p>
+            <p><strong>Profesi:</strong> sebagai siswa SMKN 1 RENGAT </p>
+            <p><strong>Tempat tinggal :</strong> desa Rantau Mapesai </p>
+            <p><strong>Deskripsi:</strong> Berpengalaman dalam menganalisis suatu jaringan skala kecil menengah .</p>
+        </div>
+
+        <div id="info-motto" class="info-box">
+            <h2>Motto Hidup</h2>
+            <p><em>"tetap lah santai asal udah imoo."</em></p>
+        </div>
+
+        <div id="info-skill" class="info-box">
+            <h2>Keahlian (Skill)</h2>
+            <ul style="list-style-type: square; margin-left: 20px; line-height: 1.8;">
+                <li><strong>Network Engineer Mahir:</strong> Routing & Switching (Cisco, MikroTik), VLAN, VPN, dan Desain Infrastruktur Jaringan kecil.</li>
+                <li><strong>Cyber Security:</strong> Firewall Configuration, Penetration Testing, Intrusion Detection System (IDS/IPS).</li>
+                <li><strong>System Protection:</strong> Analisis Keamanan Data dan Mitigasi Serangan Siber.</li>
+            </ul>
+        </div>
+
+        <div id="info-sosmed" class="info-box">
+            <h2>Sosial Media & Kontak</h2>
+            <p> instagram : muhammadmufflial_hakim</p>
+            <p> tik tok   : FLI || KIM_</p>
+            
+        </div>
+
+        <!-- GALERI 8 FOTO KEGIATAN (DAPAT DIKLIK) -->
+        <div class="gallery-section">
+            <h2>Dokumentasi 8 Kegiatan yang pernah saya ikuti cekidot</h2>
+            <div class="gallery-grid">
+                <!-- Foto 1 -->
+                <div class="gallery-item" onclick="openModal('1. KEGIATAN JAMBORE KARHUTLA', 'Poto bersama bupati inhu untuk kenang kenangan .')">
+                    <img src="gambar 1.jpeg" alt="Audit Jaringan">
+                    <p>Kegiatan Jambore Karhutla Di Siak</p>
+                </div>
+                <!-- Foto 2 -->
+                <div class="gallery-item" onclick="openModal('2. Jalan Jalan Ke Danau Siambul', 'Poto Dengan penuh kenangan yang tidak terlupakan.')">
+                    <img src="gambar 2.jpeg" alt="Konfigurasi Router">
+                    <p>Jalan Jalan Ke Danau Siambul</p>
+                </div>
+                <!-- Foto 3 -->
+                <div class="gallery-item" onclick="openModal('3. Pensi Di Pekanbaru', 'Kegiatan Yang Penuh Dengan Kenangan.')">
+                    <img src="gambar 3.jpeg" alt="Simulasi Insiden">
+                    <p>Pensi Di Pekanbaru</p>
+                </div>
+                <!-- Foto 4 -->
+                <div class="gallery-item" onclick="openModal('4. Poto Persiapan Film Pendek', 'Kegiatan Yang Mendadak Dan sangat epik.')">
+                    <img src="gambar 4.jpeg" alt="Kabel Optik">
+                    <p>Poto Persiapan Film Pendek </p>
+                </div>
+                <!-- Foto 5 -->
+                <div class="gallery-item" onclick="openModal('5. Poto kenangan Menjadi Pamong Adek Kelas', 'Hal Yang Sangat Membahagiakan Menjadi Pamong Bersama Anggota OSIS.')">
+                    <img src="gambar 5.jpeg" alt="Monitoring Server">
+                    <p>Poto kenangan Menjadi Pamong Adek Kelas</p>
+                </div>
+                <!-- Foto 6 -->
+                <div class="gallery-item" onclick="openModal('6. Hanya Poto Biasa ', 'Pengguna ip .')">
+                    <img src="gambar 6.jpeg" alt="Keamanan Nirkabel">
+                    <p>Hanya Poto Biasa </p>
+                </div>
+                <!-- Foto 7 -->
+                <div class="gallery-item" onclick="openModal('7. Poto Bersama Kontingen Inhu', 'Kami Mendapatkan Juara Ke 3 Kontingen Terbaik.')">
+                    <img src="gambar 7.jpeg" alt="Perangkat Switch">
+                    <p>Poto Bersama Kontingen Inhu  </p>
+                </div>
+                <!-- Foto 8 -->
+                <div class="gallery-item" onclick="openModal('8.Poto Sebelum Pulang ', 'Poto Terakhir Sebelum Pulang ke Kabupaten Masing Masing ')">
+                    <img src="gambar 8.jpeg" alt="Briefing Keamanan">
+                    <p>Poto Sebelum Pulang </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- TOMBOL HATI MENGAMBANG -->
+        <div class="floating-heart-container">
+            <p style="margin-bottom: 10px; color: var(--accent-cyan); font-size: 14px;">Klik hati di bawah ini:</p>
+            <button class="heart-btn" onclick="spawnHeart(event)">💙</button>
+        </div>
+
+        <!-- PEMUTAR LAGU LATAR BELAKANG -->
+        <div style="text-align: center; margin-top: 30px; padding: 20px; background: rgba(30,62,98,0.4); border-radius: 10px; border: 1px solid var(--accent-cyan);">
+            <p style="margin-bottom: 10px; color: var(--accent-cyan);">🎵 Pemutar Lagu - Musik </p>
+            <!-- Menggunakan sumber audio publik berformat MP3 yang stabil -->
+            <audio controls loop style="width: 100%; max-width: 400px;">
+                <source src="musik 1.mp3" type="audio/mpeg">
+                Browser Anda tidak mendukung elemen audio.
+            </audio>
+            <p style="font-size: 12px; color: var(--light-cyan); margin-top: 8px;">(Tekan tombol Play untuk memutar musik latar belakang)</p>
+        </div>
+    </div>
+
+    <!-- MODAL POPUP KEGIATAN -->
+    <div id="modal-kegiatan" onclick="closeModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close-btn" onclick="closeModalDirect()">&times;</span>
+            <h2 id="modal-title" style="color: var(--accent-cyan); margin-bottom: 15px;"></h2>
+            <p id="modal-desc" style="color: var(--light-cyan); line-height: 1.6;"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
